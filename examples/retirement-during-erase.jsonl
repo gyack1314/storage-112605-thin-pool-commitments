@@ -1,0 +1,11 @@
+{"at":0,"kind":"pool","record":{"slots":[0,1,2]}}
+{"at":1,"kind":"volume","record":{"name":"protected","size":2,"guarantee":2}}
+{"at":1,"kind":"volume","record":{"name":"bulk","size":3,"guarantee":0}}
+{"at":2,"kind":"write","record":{"id":"w","volume":"protected","off":0,"text":"value"}}
+{"at":3,"kind":"write_ack","record":{"id":"w","slot":0,"outcome":"stored"}}
+{"at":4,"kind":"discard","record":{"id":"d","volume":"protected","off":0,"keep_guarantee":true}}
+{"at":5,"kind":"retire","record":{"slot":1}}
+{"at":6,"kind":"write","record":{"id":"y","volume":"bulk","off":0,"text":"extra"}}
+{"at":7,"kind":"inspect","record":{}}
+{"at":8,"kind":"erase_ack","record":{"id":"d","slot":0,"outcome":"done"}}
+{"at":9,"kind":"inspect","record":{}}

@@ -1,0 +1,15 @@
+[
+  "discard",
+  "erase_ack",
+  "guarantee",
+  "inspect",
+  "move",
+  "pool",
+  "read",
+  "resize",
+  "restart",
+  "retire",
+  "volume",
+  "write",
+  "write_ack"
+]

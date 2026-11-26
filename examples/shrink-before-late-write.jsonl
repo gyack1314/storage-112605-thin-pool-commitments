@@ -1,0 +1,14 @@
+{"at":0,"kind":"pool","record":{"slots":[7,8,9,10]}}
+{"at":1,"kind":"volume","record":{"name":"station-a","size":4,"guarantee":2}}
+{"at":1,"kind":"volume","record":{"name":"station-b","size":2,"guarantee":1}}
+{"at":2,"kind":"write","record":{"id":"x","volume":"station-a","off":3,"text":"obsolete"}}
+{"at":3,"kind":"write_ack","record":{"id":"x","slot":7,"outcome":"unknown"}}
+{"at":4,"kind":"resize","record":{"id":"lower","volume":"station-a","size":3}}
+{"at":5,"kind":"move","record":{"id":"transfer","from":"station-a","to":"station-b","units":2}}
+{"at":6,"kind":"resize","record":{"id":"raise","volume":"station-a","size":4}}
+{"at":7,"kind":"restart","record":{}}
+{"at":8,"kind":"write_ack","record":{"id":"x","slot":7,"outcome":"stored"}}
+{"at":9,"kind":"read","record":{"volume":"station-a","off":3}}
+{"at":10,"kind":"inspect","record":{}}
+{"at":11,"kind":"erase_ack","record":{"id":"lower","slot":7,"outcome":"done"}}
+{"at":12,"kind":"inspect","record":{}}
